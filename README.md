@@ -13,6 +13,7 @@
 | Project | Achievement | Description | Links |
 |---------|-------------|-------------|-------|
 | **Bagel Finance** | 🥇 1st Place @ TON Bootcamp Bangkok | DeFi for index-style portfolio investing on TON | [App](https://bagel-finance-omniston.0xbagel.com/) • [Details](https://linktr.ee/bagel_fi_ton) |
+| **GbrainX** | 🥇 1st Place, GBrain Track @ c0mpiled-15: SanFransokyo #3 (Tokyo) | A marketplace where Claude Code buys an expert's verified, secret-scrubbed GBrain memory; built with a team | [Demo](https://c0mpiled15-dev.bararararatty.workers.dev) • [GitHub](https://github.com/takeokunn/gbrainx) |
 | **mira-harness** | 🥇 1st Place, Mira AI Track @ STON.fi Vibe Coding Hackathon Wave 2 | A CLI + MCP dev-tool for communicating with @mira | [Details](https://masashi-ono0611.github.io/mira-harness/) • [npm](https://www.npmjs.com/package/mira-harness) • [GitHub](https://github.com/Masashi-Ono0611/mira-harness) |
 | **Vitaquack** | 🥇 1st Place, 0G Track @ ETHGlobal 2026 Mumbai | Give a robot a budget, not your wallet — USDC spending limits on Arc, 0G decisions, World approval | [App](https://vitaquack.com/) • [Demo](https://ethglobal.com/showcase/vitaquack-uf4zk) • [GitHub](https://github.com/grmkris/eth-global-mumbai-2026) |
 | **Opensource Orchestra** | 🥇 1st Place, ENS Track @ ETHGlobal 2025 New Delhi | Giving-economy platform connecting Ethereum musicians and communities | [App](https://opensource-orchestra-web.vercel.app/) • [Demo](https://ethglobal.com/showcase/opensource-orchestra-y1egw) • [GitHub](https://github.com/grmkris/opensource-orchestra) |
