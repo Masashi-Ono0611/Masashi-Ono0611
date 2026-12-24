@@ -18,9 +18,9 @@
 | **Vitaquack** | 🥇 1st Place, 0G Track @ ETHGlobal 2026 Mumbai | Give a robot a budget, not your wallet — USDC spending limits on Arc, 0G decisions, World approval | [App](https://vitaquack.com/) • [Demo](https://ethglobal.com/showcase/vitaquack-uf4zk) • [GitHub](https://github.com/grmkris/eth-global-mumbai-2026) |
 | **Opensource Orchestra** | 🥇 1st Place, ENS Track @ ETHGlobal 2025 New Delhi | Giving-economy platform connecting Ethereum musicians and communities | [App](https://opensource-orchestra-web.vercel.app/) • [Demo](https://ethglobal.com/showcase/opensource-orchestra-y1egw) • [GitHub](https://github.com/grmkris/opensource-orchestra) |
 | **Jupiter Funds For Mike's Baby** | 🥇 1st Place, Jupiter Prize @ Clawathon Tokyo Edition | Two AI agents debate Jupiter yield moves; user vote settles onchain on Solana | [Demo](https://app.akindo.io/communities/janA9g18qU63eJvB/products/63ZnGOzxnh7PBME8) |
+| **ASCON** | 🏅 Won, Report Track @ ASCON (Nyx Foundation) | DeFi trading agent for an agent-based economic simulation, with a report on the results | [GitHub](https://github.com/Masashi-Ono0611/ascon-opus-1s) |
 | **Zen Scan** | 🥉 3rd Place @ TON x AWS Hackathon | Mindful Blockchain Security on TON | [GitHub](https://github.com/Masashi-Ono0611/zen-scan) |
 | **PHR Onchain** | 🥉 3rd Place @ Tokyo Bowl Hackathon | Bring Personal Health Record on-chain | [Demo](https://drive.google.com/file/d/1usx-1McJEa4wLCCan5y2f1FlXeSA6pYF/view?usp=sharing) |
-| **ASCON Opus 1S** | 🏅 Honorable Mention, Report Track @ ASCON (Nyx Foundation) | DeFi trading agent for an agent-based economic simulation, with a report on the results | [GitHub](https://github.com/Masashi-Ono0611/ascon-opus-1s) |
 
 ---
 
