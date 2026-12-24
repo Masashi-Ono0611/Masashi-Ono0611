@@ -20,6 +20,7 @@
 | **Jupiter Funds For Mike's Baby** | 🥇 1st Place, Jupiter Prize @ Clawathon Tokyo Edition | Two AI agents debate Jupiter yield moves; user vote settles onchain on Solana | [Demo](https://app.akindo.io/communities/janA9g18qU63eJvB/products/63ZnGOzxnh7PBME8) |
 | **Zen Scan** | 🥉 3rd Place @ TON x AWS Hackathon | Mindful Blockchain Security on TON | [GitHub](https://github.com/Masashi-Ono0611/zen-scan) |
 | **PHR Onchain** | 🥉 3rd Place @ Tokyo Bowl Hackathon | Bring Personal Health Record on-chain | [Demo](https://drive.google.com/file/d/1usx-1McJEa4wLCCan5y2f1FlXeSA6pYF/view?usp=sharing) |
+| **ASCON Opus 1S** | 🏅 Honorable Mention, Report Track @ ASCON (Nyx Foundation) | DeFi trading agent for an agent-based economic simulation competition, with a written report on the results | [GitHub](https://github.com/Masashi-Ono0611/ascon-opus-1s) |
 
 ---
 
